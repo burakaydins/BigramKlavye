@@ -2,6 +2,12 @@
 
 Türkçe haber derlemiyle eğitilen bigram modeli ve sonraki kelimeyi öneren SwiftUI uygulaması. Ayrıntılar: [proje raporu](rapor/rapor.pdf).
 
+## Ekran görüntüleri
+
+| Yaz | Keşfet | Değerlendir |
+| --- | --- | --- |
+| <img src="screenshots/yaz.png" width="250" alt="Yaz ekranı: yazılan son kelimeye göre üç öneri"> | <img src="screenshots/kesfet.png" width="250" alt="Keşfet ekranı: bir kelimeden sonra gelen olasılıklar"> | <img src="screenshots/degerlendir.png" width="250" alt="Değerlendir ekranı: eğitim verisine göre doğruluk grafiği"> |
+
 ## Klasörler
 
 | Klasör | İçerik |
@@ -13,6 +19,7 @@ Türkçe haber derlemiyle eğitilen bigram modeli ve sonraki kelimeyi öneren Sw
 | `swift-bench/` | Uygulamadaki `BigramModel.swift` ile yükleme ve öneri süresi ölçümü |
 | `swift-test/` | Metin ayrıştırma ve model yükleme kontrolleri |
 | `rapor/` | Proje raporu |
+| `screenshots/` | Uygulamanın simülatör ekran görüntüleri |
 
 ## Çalıştırma
 
