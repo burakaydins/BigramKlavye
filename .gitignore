@@ -1,0 +1,6 @@
+.DS_Store
+xcuserdata/
+build/
+corpus_raw/
+__pycache__/
+swift-bench/bench
