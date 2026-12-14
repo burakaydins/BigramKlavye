@@ -1,0 +1,369 @@
+{
+  "corpus": "tur_news_2020_300K-sentences.txt",
+  "sentences_used": 299948,
+  "test_sentences": 29994,
+  "seed": 42,
+  "lowercase_check": {
+    "girdi": "İSTANBUL'DA IŞIKLI BİR GECE",
+    "str.lower": "i̇stanbul'da işikli bi̇r gece",
+    "turkish_lower": "istanbul'da ışıklı bir gece"
+  },
+  "results": [
+    {
+      "train_sentences": 10000,
+      "train_tokens": 138937,
+      "vocab": 34490,
+      "hapax_share": 0.6298057407944332,
+      "bigram_types": 110588,
+      "export_contexts": 12768,
+      "export_kb": 658.6,
+      "fit_s": 1.88,
+      "eval_s": 19.67,
+      "positions": 405296,
+      "top1": 0.082,
+      "top3": 0.1346,
+      "top3_stem5": 0.1644,
+      "oov_rate": 0.164,
+      "unseen_context_rate": 0.1464,
+      "perplexity_laplace": 20686.385
+    },
+    {
+      "train_sentences": 25000,
+      "train_tokens": 348706,
+      "vocab": 60515,
+      "hapax_share": 0.5867305626704123,
+      "bigram_types": 251353,
+      "export_contexts": 25009,
+      "export_kb": 1303.0,
+      "fit_s": 0.31,
+      "eval_s": 90.24,
+      "positions": 405296,
+      "top1": 0.0928,
+      "top3": 0.1531,
+      "top3_stem5": 0.186,
+      "oov_rate": 0.1076,
+      "unseen_context_rate": 0.0955,
+      "perplexity_laplace": 28343.4878
+    },
+    {
+      "train_sentences": 50000,
+      "train_tokens": 695537,
+      "vocab": 89998,
+      "hapax_share": 0.5585457454610102,
+      "bigram_types": 457839,
+      "export_contexts": 39730,
+      "export_kb": 2081.0,
+      "fit_s": 1.78,
+      "eval_s": 41.8,
+      "positions": 405296,
+      "top1": 0.1006,
+      "top3": 0.1664,
+      "top3_stem5": 0.1999,
+      "oov_rate": 0.0764,
+      "unseen_context_rate": 0.0676,
+      "perplexity_laplace": 33474.8716
+    },
+    {
+      "train_sentences": 100000,
+      "train_tokens": 1391931,
+      "vocab": 131665,
+      "hapax_share": 0.532389017582501,
+      "bigram_types": 825767,
+      "export_contexts": 61568,
+      "export_kb": 3239.8,
+      "fit_s": 1.21,
+      "eval_s": 48.07,
+      "positions": 405296,
+      "top1": 0.107,
+      "top3": 0.1785,
+      "top3_stem5": 0.2135,
+      "oov_rate": 0.0537,
+      "unseen_context_rate": 0.0472,
+      "perplexity_laplace": 37342.6485
+    },
+    {
+      "train_sentences": 200000,
+      "train_tokens": 2778155,
+      "vocab": 189634,
+      "hapax_share": 0.51355769534999,
+      "bigram_types": 1465345,
+      "export_contexts": 92246,
+      "export_kb": 4870.9,
+      "fit_s": 2.33,
+      "eval_s": 90.81,
+      "positions": 405296,
+      "top1": 0.1124,
+      "top3": 0.1887,
+      "top3_stem5": 0.224,
+      "oov_rate": 0.0371,
+      "unseen_context_rate": 0.0326,
+      "perplexity_laplace": 39446.1829
+    },
+    {
+      "train_sentences": 269954,
+      "train_tokens": 3745208,
+      "vocab": 221367,
+      "hapax_share": 0.5062181806683019,
+      "bigram_types": 1871207,
+      "export_contexts": 109307,
+      "export_kb": 5778.8,
+      "fit_s": 2.93,
+      "eval_s": 123.44,
+      "positions": 405296,
+      "top1": 0.1143,
+      "top3": 0.1923,
+      "top3_stem5": 0.2279,
+      "oov_rate": 0.0315,
+      "unseen_context_rate": 0.0277,
+      "perplexity_laplace": 39804.0238
+    }
+  ],
+  "examples": {
+    "türkiye": [
+      [
+        "ile",
+        0.0532
+      ],
+      [
+        "ve",
+        0.0432
+      ],
+      [
+        "genelinde",
+        0.0325
+      ]
+    ],
+    "bir": [
+      [
+        "şekilde",
+        0.0306
+      ],
+      [
+        "şey",
+        0.0185
+      ],
+      [
+        "süre",
+        0.0151
+      ]
+    ],
+    "cumhurbaşkanı": [
+      [
+        "recep",
+        0.2789
+      ],
+      [
+        "erdoğan",
+        0.1994
+      ],
+      [
+        "erdoğan'ın",
+        0.0799
+      ]
+    ],
+    "olarak": [
+      [
+        "da",
+        0.0224
+      ],
+      [
+        "bilinen",
+        0.0152
+      ],
+      [
+        "bu",
+        0.0136
+      ]
+    ],
+    "son": [
+      [
+        "dakika",
+        0.1791
+      ],
+      [
+        "olarak",
+        0.0533
+      ],
+      [
+        "derece",
+        0.0429
+      ]
+    ],
+    "ilk": [
+      [
+        "kez",
+        0.0905
+      ],
+      [
+        "olarak",
+        0.0448
+      ],
+      [
+        "defa",
+        0.0365
+      ]
+    ],
+    "yeni": [
+      [
+        "tip",
+        0.1762
+      ],
+      [
+        "bir",
+        0.1308
+      ],
+      [
+        "vaka",
+        0.025
+      ]
+    ],
+    "milli": [
+      [
+        "eğitim",
+        0.1906
+      ],
+      [
+        "savunma",
+        0.1657
+      ],
+      [
+        "piyango",
+        0.0406
+      ]
+    ],
+    "sağlık": [
+      [
+        "bakanı",
+        0.135
+      ],
+      [
+        "bakanlığı",
+        0.0774
+      ],
+      [
+        "ekipleri",
+        0.0402
+      ]
+    ],
+    "koronavirüs": [
+      [
+        "kovid-19",
+        0.1307
+      ],
+      [
+        "salgını",
+        0.1097
+      ],
+      [
+        "nedeniyle",
+        0.0753
+      ]
+    ],
+    "istanbul": [
+      [
+        "büyükşehir",
+        0.0979
+      ],
+      [
+        "il",
+        0.045
+      ],
+      [
+        "cumhuriyet",
+        0.0295
+      ]
+    ],
+    "ve": [
+      [
+        "bu",
+        0.0136
+      ],
+      [
+        "sosyal",
+        0.0074
+      ],
+      [
+        "diğer",
+        0.0058
+      ]
+    ],
+    "<s>": [
+      [
+        "bu",
+        0.0466
+      ],
+      [
+        "bir",
+        0.0091
+      ],
+      [
+        "ancak",
+        0.0082
+      ]
+    ]
+  },
+  "python_lookup_us": 3.02,
+  "turkiye_forms_count": 78,
+  "turkiye_forms_top": [
+    [
+      "türkiye",
+      5019
+    ],
+    [
+      "türkiye'nin",
+      2955
+    ],
+    [
+      "türkiye'de",
+      2296
+    ],
+    [
+      "türkiye'ye",
+      999
+    ],
+    [
+      "türkiye'deki",
+      413
+    ],
+    [
+      "türkiye'yi",
+      404
+    ],
+    [
+      "türkiye'den",
+      312
+    ],
+    [
+      "türkiyem",
+      31
+    ],
+    [
+      "türkiye-ab",
+      16
+    ],
+    [
+      "türkiye'yle",
+      16
+    ],
+    [
+      "türkiye'dir",
+      14
+    ],
+    [
+      "türkiye-yunanistan",
+      13
+    ],
+    [
+      "türkiye-iran",
+      9
+    ],
+    [
+      "türkiye-rusya",
+      9
+    ],
+    [
+      "türkiye'mizin",
+      7
+    ]
+  ]
+}
